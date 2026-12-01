@@ -2836,6 +2836,11 @@ RECREATE Picklist color__c (
       order(566),
       active(false)
    ),
+   Picklistentry steel__c(
+      value('Steel'),
+      order(567),
+      active(true)
+   ),
    system_managed(false),
    order_type('order_asc__sys')
 );
