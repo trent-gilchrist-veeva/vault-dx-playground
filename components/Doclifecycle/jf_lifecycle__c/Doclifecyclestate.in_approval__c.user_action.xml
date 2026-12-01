@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="in_authoring__c" label="Reject" publicKey="reject__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="approved__c" label="Approve" publicKey="approve__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

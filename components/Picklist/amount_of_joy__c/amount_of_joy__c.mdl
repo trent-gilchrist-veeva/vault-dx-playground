@@ -1,0 +1,141 @@
+RECREATE Picklist amount_of_joy__c (
+   label('Amount of Joy (git practice)'),
+   active(true),
+   Picklistentry joyless__c(
+      value('Joyless'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry moderate_joy__c(
+      value('Moderate Joy'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry exuberant_joy__c(
+      value('Exuberant Joy'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry off_the_charts_joy__c(
+      value('Off the Charts Joy'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry stefan_test__c(
+      value('Stefan test'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry pure_bliss__c(
+      value('Pure Bliss'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry overjoyed_af__c(
+      value('Overjoyed AF'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry controlled_pure_chaos_ami__c(
+      value('Controlled & Pure Chaos AMI'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry having_fun_gm__c(
+      value('Having Fun GM'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry this_is_a_serious_new_entry__c(
+      value('this is a serious new entry'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry moderate_joy_yk__c(
+      value('Moderate Joy YK'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry medium_joy_ab__c(
+      value('Medium Joy AB'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry baby_smile_cs__c(
+      value('Baby Smile CS'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry freshly_baked_cookies_joy_fp__c(
+      value('Freshly Baked Cookies Joy FP'),
+      order(13),
+      active(false)
+   ),
+   Picklistentry sunny_yellow_at__c(
+      value('Sunny Yellow AT'),
+      order(14),
+      active(false)
+   ),
+   Picklistentry coral_pink_at__c(
+      value('Coral Pink AT'),
+      order(15),
+      active(false)
+   ),
+   Picklistentry so_so_jb__c(
+      value('So So JB'),
+      order(16),
+      active(false)
+   ),
+   Picklistentry testhj__c(
+      value('TestHJ - git practice'),
+      order(17),
+      active(false)
+   ),
+   Picklistentry joyful_jr__c(
+      value('Joyful JR'),
+      order(18),
+      active(false)
+   ),
+   Picklistentry content_ks__c(
+      value('Content KS'),
+      order(19),
+      active(false)
+   ),
+   Picklistentry ascendent_euphoria_et__c(
+      value('Ascendent Euphoria ET'),
+      order(20),
+      active(false)
+   ),
+   Picklistentry sunset_on_the_beach_se__c(
+      value('Sunset on the Beach SE'),
+      order(21),
+      active(false)
+   ),
+   Picklistentry unconstrainable_delight_kk__c(
+      value('Unconstrainable Delight KK'),
+      order(22),
+      active(false)
+   ),
+   Picklistentry elevated_joy_psp__c(
+      value('Elevated Joy PSP'),
+      order(23),
+      active(false)
+   ),
+   Picklistentry extremely_pure_bliss_lh__c(
+      value('Extremely Pure Bliss LH'),
+      order(24),
+      active(false)
+   ),
+   Picklistentry heavenly__c(
+      value('Heavenly'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry depth_of_despair__c(
+      value('Depth of Despair'),
+      order(26),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

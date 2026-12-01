@@ -1,0 +1,6 @@
+RECREATE Securityprofile dx_playground_power_user__c (
+   label('DX Playground Power User'),
+   active(true),
+   description('Self-registered DX Playground users: admin access to everything except creating or editing users.'),
+   permission_sets('dx_playground_power_user_actions__c')
+);

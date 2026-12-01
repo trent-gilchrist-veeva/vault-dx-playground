@@ -1,0 +1,2841 @@
+RECREATE Picklist color__c (
+   label('Colors'),
+   active(true),
+   Picklistentry 9ed7e6_lkc__c(
+      value('#9ED7E6 LKC'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry alligator_green_mra__c(
+      value('Alligator Green MRA'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry amaranth_sz__c(
+      value('Amaranth SZ'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry amber_pp__c(
+      value('Amber PP'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry amethyst_gs__c(
+      value('Amethyst GS'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry apple_green_re__c(
+      value('Apple Green RE'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry apricot_bs__c(
+      value('Apricot BS'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry aqua_blue_tj__c(
+      value('Aqua Blue TJ'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry aqua_ecs__c(
+      value('Aqua ECS'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry aqua_lf__c(
+      value('Aqua LF'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry aquamarine_dc__c(
+      value('Aquamarine DC'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry ash_kk__c(
+      value('Ash KK'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry aubergine_es__c(
+      value('Aubergine ES'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry auburne_an__c(
+      value('Auburne AN'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry averland_sunset_cmd__c(
+      value('Averland Sunset CMD'),
+      order(14),
+      active(false)
+   ),
+   Picklistentry azure_ji__c(
+      value('Azure JI'),
+      order(15),
+      active(false)
+   ),
+   Picklistentry baby_blue_cm__c(
+      value('Baby blue CM'),
+      order(16),
+      active(false)
+   ),
+   Picklistentry baby_blue_sb__c(
+      value('Baby Blue SB'),
+      order(17),
+      active(false)
+   ),
+   Picklistentry beautiful_orange_jv__c(
+      value('Beautiful Orange JV'),
+      order(18),
+      active(false)
+   ),
+   Picklistentry beige_pm__c(
+      value('Beige PM'),
+      order(19),
+      active(false)
+   ),
+   Picklistentry beige_ts__c(
+      value('Beige TS'),
+      order(20),
+      active(false)
+   ),
+   Picklistentry bismuth_th__c(
+      value('Bismuth TH'),
+      order(21),
+      active(false)
+   ),
+   Picklistentry black_am__c(
+      value('Black AM'),
+      order(22),
+      active(false)
+   ),
+   Picklistentry black_ger__c(
+      value('Black GER'),
+      order(23),
+      active(false)
+   ),
+   Picklistentry black_hy__c(
+      value('Black HY'),
+      order(24),
+      active(false)
+   ),
+   Picklistentry black_rl__c(
+      value('Black RL'),
+      order(25),
+      active(false)
+   ),
+   Picklistentry black_ta__c(
+      value('Black TA'),
+      order(26),
+      active(false)
+   ),
+   Picklistentry blaugrn_as__c(
+      value('BlaugrÃ¼n AS'),
+      order(27),
+      active(false)
+   ),
+   Picklistentry blood_red_rl__c(
+      value('Blood Red RL'),
+      order(28),
+      active(false)
+   ),
+   Picklistentry blue_af__c(
+      value('Blue AF'),
+      order(29),
+      active(false)
+   ),
+   Picklistentry blue_ag__c(
+      value('Blue AG'),
+      order(30),
+      active(false)
+   ),
+   Picklistentry blue_amk__c(
+      value('Blue AMK'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry blue_eg__c(
+      value('Blue EG'),
+      order(32),
+      active(false)
+   ),
+   Picklistentry blue_gb__c(
+      value('Blue GB'),
+      order(33),
+      active(false)
+   ),
+   Picklistentry blue_hh__c(
+      value('Blue HH'),
+      order(34),
+      active(false)
+   ),
+   Picklistentry blue_jm__c(
+      value('Blue JM'),
+      order(35),
+      active(false)
+   ),
+   Picklistentry blue_jqy__c(
+      value('Blue JQY'),
+      order(36),
+      active(false)
+   ),
+   Picklistentry blue_js__c(
+      value('Blue JS'),
+      order(37),
+      active(false)
+   ),
+   Picklistentry blue_mb__c(
+      value('Blue MB'),
+      order(38),
+      active(false)
+   ),
+   Picklistentry blue_nv__c(
+      value('Blue NV'),
+      order(39),
+      active(false)
+   ),
+   Picklistentry blue_rh__c(
+      value('Blue RH'),
+      order(40),
+      active(false)
+   ),
+   Picklistentry blue_rz__c(
+      value('Blue RZ'),
+      order(41),
+      active(false)
+   ),
+   Picklistentry blue_sc__c(
+      value('Blue SC'),
+      order(42),
+      active(false)
+   ),
+   Picklistentry blue_sv__c(
+      value('Blue SV'),
+      order(43),
+      active(false)
+   ),
+   Picklistentry blue_tb__c(
+      value('Blue TB'),
+      order(44),
+      active(false)
+   ),
+   Picklistentry blue_topaz_bc__c(
+      value('Blue Topaz BC'),
+      order(45),
+      active(false)
+   ),
+   Picklistentry blue_ws__c(
+      value('Blue WS'),
+      order(46),
+      active(false)
+   ),
+   Picklistentry blueblack_wkk__c(
+      value('Blueblack WKK'),
+      order(47),
+      active(false)
+   ),
+   Picklistentry brazilyellow_pm__c(
+      value('Brazil-Yellow PM'),
+      order(48),
+      active(false)
+   ),
+   Picklistentry bright_orange_wj__c(
+      value('Bright Orange WJ'),
+      order(49),
+      active(false)
+   ),
+   Picklistentry bright_pink_af__c(
+      value('Bright Pink AF'),
+      order(50),
+      active(false)
+   ),
+   Picklistentry brilliant_blue_mw__c(
+      value('Brilliant Blue MW'),
+      order(51),
+      active(false)
+   ),
+   Picklistentry bronze_el__c(
+      value('Bronze EL'),
+      order(52),
+      active(false)
+   ),
+   Picklistentry brown_bg__c(
+      value('Brown BG'),
+      order(53),
+      active(false)
+   ),
+   Picklistentry brown_sk__c(
+      value('Brown SK'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry brown_sm__c(
+      value('Brown SM'),
+      order(55),
+      active(false)
+   ),
+   Picklistentry burgundy_cmv__c(
+      value('Burgundy CMV'),
+      order(56),
+      active(false)
+   ),
+   Picklistentry burgundy_cs__c(
+      value('Burgundy CS'),
+      order(57),
+      active(false)
+   ),
+   Picklistentry burgundy_fs__c(
+      value('Burgundy FS'),
+      order(58),
+      active(false)
+   ),
+   Picklistentry burgundy_rc__c(
+      value('Burgundy RC'),
+      order(59),
+      active(false)
+   ),
+   Picklistentry burgundy_ws__c(
+      value('Burgundy WS'),
+      order(60),
+      active(false)
+   ),
+   Picklistentry burnt_orange_bf5700_sfh__c(
+      value('Burnt Orange #BF5700 SFH'),
+      order(61),
+      active(false)
+   ),
+   Picklistentry burnt_orange_bm__c(
+      value('Burnt Orange BM'),
+      order(62),
+      active(false)
+   ),
+   Picklistentry burnt_orange_fll__c(
+      value('Burnt Orange FLL'),
+      order(63),
+      active(false)
+   ),
+   Picklistentry butter_yellow_lh__c(
+      value('Butter Yellow LH'),
+      order(64),
+      active(false)
+   ),
+   Picklistentry calm_forest_green_me__c(
+      value('Calm Forest Green ME'),
+      order(65),
+      active(false)
+   ),
+   Picklistentry carmine_dd__c(
+      value('Carmine DD'),
+      order(66),
+      active(false)
+   ),
+   Picklistentry cerulean_ag__c(
+      value('Cerulean AG'),
+      order(67),
+      active(false)
+   ),
+   Picklistentry cerulean_gwm__c(
+      value('Cerulean GWM'),
+      order(68),
+      active(false)
+   ),
+   Picklistentry cerulean_hc__c(
+      value('Cerulean HC'),
+      order(69),
+      active(false)
+   ),
+   Picklistentry cerulean_mauve_aa__c(
+      value('Cerulean Mauve AA'),
+      order(70),
+      active(false)
+   ),
+   Picklistentry charcoal_ah__c(
+      value('Charcoal AH'),
+      order(71),
+      active(false)
+   ),
+   Picklistentry chartreuse_apg__c(
+      value('Chartreuse APG'),
+      order(72),
+      active(false)
+   ),
+   Picklistentry chartreuse_es__c(
+      value('Chartreuse ES'),
+      order(73),
+      active(false)
+   ),
+   Picklistentry chartreuse_sah__c(
+      value('Chartreuse SAH'),
+      order(74),
+      active(false)
+   ),
+   Picklistentry chartreuse_tarj__c(
+      value('Chartreuse TARJ'),
+      order(75),
+      active(false)
+   ),
+   Picklistentry cherry_blossom_pink_sk__c(
+      value('Cherry Blossom Pink SK'),
+      order(76),
+      active(false)
+   ),
+   Picklistentry citron_mac__c(
+      value('Citron MAC'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry cloud_blue_ll__c(
+      value('Cloud Blue LL'),
+      order(78),
+      active(false)
+   ),
+   Picklistentry cobalt_ge__c(
+      value('Cobalt GE'),
+      order(79),
+      active(false)
+   ),
+   Picklistentry coral_ac__c(
+      value('Coral AC'),
+      order(80),
+      active(false)
+   ),
+   Picklistentry coral_blue_5_bs__c(
+      value('Coral Blue #5 BS'),
+      order(81),
+      active(false)
+   ),
+   Picklistentry coral_kg__c(
+      value('Coral KG'),
+      order(82),
+      active(false)
+   ),
+   Picklistentry coral_mw__c(
+      value('Coral MW'),
+      order(83),
+      active(false)
+   ),
+   Picklistentry coral_rbj__c(
+      value('Coral RBJ'),
+      order(84),
+      active(false)
+   ),
+   Picklistentry cotton_candy_ms__c(
+      value('Cotton Candy MS'),
+      order(85),
+      active(false)
+   ),
+   Picklistentry crimson_er__c(
+      value('Crimson ER'),
+      order(86),
+      active(false)
+   ),
+   Picklistentry crimson_red_ca__c(
+      value('Crimson Red CA'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry crimson_tg__c(
+      value('Crimson TG'),
+      order(88),
+      active(false)
+   ),
+   Picklistentry ct__c(
+      value('CT'),
+      order(89),
+      active(false)
+   ),
+   Picklistentry cyan_blue_rv__c(
+      value('Cyan Blue RV'),
+      order(90),
+      active(false)
+   ),
+   Picklistentry cyan_cb__c(
+      value('Cyan CB'),
+      order(91),
+      active(false)
+   ),
+   Picklistentry cyan_dm__c(
+      value('Cyan DM'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry cyan_jf__c(
+      value('Cyan JF'),
+      order(93),
+      active(false)
+   ),
+   Picklistentry cyan_mb__c(
+      value('Cyan MB'),
+      order(94),
+      active(false)
+   ),
+   Picklistentry cyan_rtj__c(
+      value('Cyan RTJ'),
+      order(95),
+      active(false)
+   ),
+   Picklistentry cyclone_cardinal_and_gold_jsr__c(
+      value('Cyclone Cardinal and Gold JSR'),
+      order(96),
+      active(false)
+   ),
+   Picklistentry daidaiiro_hh__c(
+      value('Daidaiiro HH'),
+      order(97),
+      active(false)
+   ),
+   Picklistentry dark_blue_hs__c(
+      value('Dark Blue HS'),
+      order(98),
+      active(false)
+   ),
+   Picklistentry dark_blue_jw__c(
+      value('Dark Blue JW'),
+      order(99),
+      active(false)
+   ),
+   Picklistentry dark_cyan_sba__c(
+      value('Dark Cyan SBA'),
+      order(100),
+      active(false)
+   ),
+   Picklistentry dark_magenta_jc__c(
+      value('Dark Magenta JC'),
+      order(101),
+      active(false)
+   ),
+   Picklistentry dark_orange_wh__c(
+      value('Dark Orange WH'),
+      order(102),
+      active(false)
+   ),
+   Picklistentry dark_yellow_hs__c(
+      value('Dark Yellow HS'),
+      order(103),
+      active(false)
+   ),
+   Picklistentry deep_orange_my__c(
+      value('Deep Orange MY'),
+      order(104),
+      active(false)
+   ),
+   Picklistentry dragon_green_ku__c(
+      value('Dragon Green KU'),
+      order(105),
+      active(false)
+   ),
+   Picklistentry dusty_rose_lh__c(
+      value('Dusty Rose LH'),
+      order(106),
+      active(false)
+   ),
+   Picklistentry electric_violet_cs__c(
+      value('Electric Violet CS'),
+      order(107),
+      active(false)
+   ),
+   Picklistentry emerald_go__c(
+      value('Emerald - GO'),
+      order(108),
+      active(true)
+   ),
+   Picklistentry emerald_lh__c(
+      value('Emerald - LH'),
+      order(109),
+      active(true)
+   ),
+   Picklistentry emerald_green_km__c(
+      value('Emerald Green KM'),
+      order(110),
+      active(false)
+   ),
+   Picklistentry emerald_vc__c(
+      value('Emerald VC'),
+      order(111),
+      active(false)
+   ),
+   Picklistentry everton_blue_lt__c(
+      value('Everton Blue LT'),
+      order(112),
+      active(true)
+   ),
+   Picklistentry fakecolor_jr__c(
+      value('FAKECOLOR JR'),
+      order(113),
+      active(false)
+   ),
+   Picklistentry fire_engine_red_ms__c(
+      value('Fire Engine Red MS'),
+      order(114),
+      active(false)
+   ),
+   Picklistentry firetruck_red_rm__c(
+      value('Firetruck Red RM'),
+      order(115),
+      active(false)
+   ),
+   Picklistentry fluorescent_red_mm__c(
+      value('Fluorescent Red MM'),
+      order(116),
+      active(false)
+   ),
+   Picklistentry forest_green_bal__c(
+      value('Forest Green BAL'),
+      order(117),
+      active(false)
+   ),
+   Picklistentry forest_green_cw__c(
+      value('Forest Green CW'),
+      order(118),
+      active(false)
+   ),
+   Picklistentry forest_green_lg__c(
+      value('Forest Green LG'),
+      order(119),
+      active(false)
+   ),
+   Picklistentry forest_green_ne__c(
+      value('Forest Green NE'),
+      order(120),
+      active(false)
+   ),
+   Picklistentry forest_green_zh__c(
+      value('Forest Green ZH'),
+      order(121),
+      active(false)
+   ),
+   Picklistentry fuchsia_ma__c(
+      value('Fuchsia MA'),
+      order(122),
+      active(false)
+   ),
+   Picklistentry fuschia_agp__c(
+      value('Fuschia AGP'),
+      order(123),
+      active(false)
+   ),
+   Picklistentry fuscia_jr__c(
+      value('Fuscia JR'),
+      order(124),
+      active(false)
+   ),
+   Picklistentry fushia_ls__c(
+      value('Fushia LS'),
+      order(125),
+      active(false)
+   ),
+   Picklistentry glacier_ms__c(
+      value('Glacier MS'),
+      order(126),
+      active(false)
+   ),
+   Picklistentry glaucous_umber_aa__c(
+      value('Glaucous Umber AA'),
+      order(127),
+      active(false)
+   ),
+   Picklistentry glowing_red_mt__c(
+      value('Glowing Red MT'),
+      order(128),
+      active(false)
+   ),
+   Picklistentry gold_jz__c(
+      value('Gold JZ'),
+      order(129),
+      active(false)
+   ),
+   Picklistentry gold_mh__c(
+      value('Gold MH'),
+      order(130),
+      active(false)
+   ),
+   Picklistentry goldenrod_mg__c(
+      value('Goldenrod MG'),
+      order(131),
+      active(false)
+   ),
+   Picklistentry gr33yne_cjwb__c(
+      value('GR33yne_CJWB'),
+      order(132),
+      active(false)
+   ),
+   Picklistentry grass_green_ba__c(
+      value('Grass Green BA'),
+      order(133),
+      active(false)
+   ),
+   Picklistentry green_se__c(
+      value('Green - SE'),
+      order(134),
+      active(true)
+   ),
+   Picklistentry green_acp__c(
+      value('Green ACP'),
+      order(135),
+      active(false)
+   ),
+   Picklistentry green_ch__c(
+      value('Green CH'),
+      order(136),
+      active(false)
+   ),
+   Picklistentry green_dd__c(
+      value('Green DD'),
+      order(137),
+      active(false)
+   ),
+   Picklistentry green_fh__c(
+      value('Green FH'),
+      order(138),
+      active(false)
+   ),
+   Picklistentry green_gss__c(
+      value('Green GSS'),
+      order(139),
+      active(false)
+   ),
+   Picklistentry green_jg__c(
+      value('Green JG'),
+      order(140),
+      active(false)
+   ),
+   Picklistentry green_mt__c(
+      value('Green MT'),
+      order(141),
+      active(true)
+   ),
+   Picklistentry green_mzs__c(
+      value('Green MZS'),
+      order(142),
+      active(false)
+   ),
+   Picklistentry green_nd__c(
+      value('Green ND'),
+      order(143),
+      active(false)
+   ),
+   Picklistentry green_of__c(
+      value('Green OF'),
+      order(144),
+      active(false)
+   ),
+   Picklistentry green_rk__c(
+      value('Green RK'),
+      order(145),
+      active(false)
+   ),
+   Picklistentry green_rm__c(
+      value('Green RM'),
+      order(146),
+      active(false)
+   ),
+   Picklistentry green_rs__c(
+      value('Green RS'),
+      order(147),
+      active(false)
+   ),
+   Picklistentry green_wh__c(
+      value('Green WH'),
+      order(148),
+      active(false)
+   ),
+   Picklistentry grey_kjl__c(
+      value('Grey KJL'),
+      order(149),
+      active(false)
+   ),
+   Picklistentry grey_vb__c(
+      value('Grey VB'),
+      order(150),
+      active(false)
+   ),
+   Picklistentry greyed_lavender_jh__c(
+      value('Greyed Lavender JH'),
+      order(151),
+      active(false)
+   ),
+   Picklistentry gumiguta_ik__c(
+      value('Gumiguta IK'),
+      order(152),
+      active(false)
+   ),
+   Picklistentry hazel_bp__c(
+      value('Hazel BP'),
+      order(153),
+      active(false)
+   ),
+   Picklistentry heliotrope_ba__c(
+      value('Heliotrope BA'),
+      order(154),
+      active(false)
+   ),
+   Picklistentry hot_pink_lab__c(
+      value('Hot Pink LAB'),
+      order(155),
+      active(true)
+   ),
+   Picklistentry hot_pink_ws__c(
+      value('Hot Pink WS'),
+      order(156),
+      active(false)
+   ),
+   Picklistentry hunter_green_st__c(
+      value('Hunter Green ST'),
+      order(157),
+      active(false)
+   ),
+   Picklistentry indigo_11_jc__c(
+      value('Indigo 11 - JC'),
+      order(158),
+      active(false)
+   ),
+   Picklistentry indigo_bk__c(
+      value('Indigo BK'),
+      order(159),
+      active(true)
+   ),
+   Picklistentry indigo_mw__c(
+      value('Indigo MW'),
+      order(160),
+      active(true)
+   ),
+   Picklistentry institutional_grey_tg__c(
+      value('Institutional Grey TG'),
+      order(161),
+      active(false)
+   ),
+   Picklistentry interlagos_blue_gb__c(
+      value('Interlagos Blue GB'),
+      order(162),
+      active(false)
+   ),
+   Picklistentry invisible_color_af__c(
+      value('Invisible Color AF'),
+      order(163),
+      active(false)
+   ),
+   Picklistentry ivory_white_jc__c(
+      value('Ivory White JC'),
+      order(164),
+      active(false)
+   ),
+   Picklistentry jade_green_aa__c(
+      value('Jade Green AA'),
+      order(165),
+      active(false)
+   ),
+   Picklistentry jet_black_cbm__c(
+      value('Jet Black CBM'),
+      order(166),
+      active(true)
+   ),
+   Picklistentry kelly_green_ms__c(
+      value('Kelly Green MS'),
+      order(167),
+      active(false)
+   ),
+   Picklistentry khaki_bk__c(
+      value('Khaki BK'),
+      order(168),
+      active(false)
+   ),
+   Picklistentry lapis_ltk__c(
+      value('Lapis LTK'),
+      order(169),
+      active(false)
+   ),
+   Picklistentry lavendar_rr__c(
+      value('Lavendar RR'),
+      order(170),
+      active(false)
+   ),
+   Picklistentry lavender_cmk__c(
+      value('Lavender CMK'),
+      order(171),
+      active(false)
+   ),
+   Picklistentry lavender_mc__c(
+      value('Lavender MC'),
+      order(172),
+      active(false)
+   ),
+   Picklistentry lavender_mcm__c(
+      value('Lavender MCM'),
+      order(173),
+      active(false)
+   ),
+   Picklistentry lavender_mw__c(
+      value('Lavender MW'),
+      order(174),
+      active(false)
+   ),
+   Picklistentry lemon_yellow_mw__c(
+      value('Lemon Yellow MW'),
+      order(175),
+      active(false)
+   ),
+   Picklistentry light_blue_edl__c(
+      value('Light Blue EDL'),
+      order(176),
+      active(false)
+   ),
+   Picklistentry light_blue_md__c(
+      value('Light Blue MD'),
+      order(177),
+      active(false)
+   ),
+   Picklistentry light_brown_wl__c(
+      value('Light Brown WL'),
+      order(178),
+      active(false)
+   ),
+   Picklistentry light_magenta_sc__c(
+      value('Light Magenta SC'),
+      order(179),
+      active(false)
+   ),
+   Picklistentry light_purple_eb__c(
+      value('Light Purple EB'),
+      order(180),
+      active(false)
+   ),
+   Picklistentry light_purple_jy__c(
+      value('Light Purple JY'),
+      order(181),
+      active(false)
+   ),
+   Picklistentry light_teal_blue_im__c(
+      value('Light Teal Blue IM'),
+      order(182),
+      active(false)
+   ),
+   Picklistentry light_turquoise_fd__c(
+      value('Light Turquoise FD'),
+      order(183),
+      active(false)
+   ),
+   Picklistentry lilac_purple_ob__c(
+      value('Lilac Purple OB'),
+      order(184),
+      active(false)
+   ),
+   Picklistentry lilac_tg__c(
+      value('Lilac TG'),
+      order(185),
+      active(true)
+   ),
+   Picklistentry lilac_vp__c(
+      value('Lilac VP'),
+      order(186),
+      active(false)
+   ),
+   Picklistentry lilac_ws__c(
+      value('Lilac WS'),
+      order(187),
+      active(false)
+   ),
+   Picklistentry lile_purple_amm__c(
+      value('Lile Purple AMM'),
+      order(188),
+      active(false)
+   ),
+   Picklistentry lime_green_js__c(
+      value('Lime Green JS'),
+      order(189),
+      active(false)
+   ),
+   Picklistentry lime_green_mh__c(
+      value('Lime Green MH'),
+      order(190),
+      active(false)
+   ),
+   Picklistentry liverpool_red_zd__c(
+      value('Liverpool Red ZD'),
+      order(191),
+      active(false)
+   ),
+   Picklistentry macaroni_and_cheese_mk__c(
+      value('Macaroni and Cheese MK'),
+      order(192),
+      active(false)
+   ),
+   Picklistentry magenta_aea__c(
+      value('Magenta AEA'),
+      order(193),
+      active(false)
+   ),
+   Picklistentry magenta_amanr__c(
+      value('Magenta AMANR'),
+      order(194),
+      active(false)
+   ),
+   Picklistentry magenta_bjo__c(
+      value('Magenta BJO'),
+      order(195),
+      active(false)
+   ),
+   Picklistentry magenta_co__c(
+      value('Magenta CO'),
+      order(196),
+      active(false)
+   ),
+   Picklistentry magenta_is__c(
+      value('Magenta IS'),
+      order(197),
+      active(false)
+   ),
+   Picklistentry magenta_jq__c(
+      value('Magenta JQ'),
+      order(198),
+      active(false)
+   ),
+   Picklistentry magenta_mc__c(
+      value('Magenta MC'),
+      order(199),
+      active(false)
+   ),
+   Picklistentry magenta_mhs__c(
+      value('Magenta MHS'),
+      order(200),
+      active(true)
+   ),
+   Picklistentry magenta_sc__c(
+      value('Magenta SC'),
+      order(201),
+      active(false)
+   ),
+   Picklistentry magento__c(
+      value('Magento'),
+      order(202),
+      active(false)
+   ),
+   Picklistentry mahogany_mj__c(
+      value('Mahogany MJ'),
+      order(203),
+      active(false)
+   ),
+   Picklistentry mahogany_nm__c(
+      value('Mahogany NM'),
+      order(204),
+      active(false)
+   ),
+   Picklistentry marigold_st__c(
+      value('Marigold S.T.'),
+      order(205),
+      active(false)
+   ),
+   Picklistentry marine_blue_mb__c(
+      value('Marine Blue MB'),
+      order(206),
+      active(false)
+   ),
+   Picklistentry maroon_ak__c(
+      value('Maroon AK'),
+      order(207),
+      active(false)
+   ),
+   Picklistentry maroon_gem__c(
+      value('Maroon GEM'),
+      order(208),
+      active(false)
+   ),
+   Picklistentry maroon_mt__c(
+      value('Maroon MT'),
+      order(209),
+      active(false)
+   ),
+   Picklistentry maroon_rb__c(
+      value('Maroon RB'),
+      order(210),
+      active(false)
+   ),
+   Picklistentry maroon_rl__c(
+      value('Maroon RL'),
+      order(211),
+      active(false)
+   ),
+   Picklistentry matte_black_sm__c(
+      value('Matte Black SM'),
+      order(212),
+      active(false)
+   ),
+   Picklistentry mauve_aib__c(
+      value('Mauve AIB'),
+      order(213),
+      active(false)
+   ),
+   Picklistentry mauve_cjs__c(
+      value('Mauve CJS'),
+      order(214),
+      active(false)
+   ),
+   Picklistentry melon_ch__c(
+      value('Melon CH'),
+      order(215),
+      active(false)
+   ),
+   Picklistentry midnight_black_am__c(
+      value('Midnight Black AM'),
+      order(216),
+      active(false)
+   ),
+   Picklistentry midnight_black_dg__c(
+      value('Midnight Black DG'),
+      order(217),
+      active(false)
+   ),
+   Picklistentry midnight_green_kvb__c(
+      value('Midnight Green KVB'),
+      order(218),
+      active(false)
+   ),
+   Picklistentry mint_green_mz__c(
+      value('Mint Green MZ'),
+      order(219),
+      active(false)
+   ),
+   Picklistentry mint_jf__c(
+      value('Mint JF'),
+      order(220),
+      active(false)
+   ),
+   Picklistentry modra_ms__c(
+      value('Modra MS'),
+      order(221),
+      active(false)
+   ),
+   Picklistentry moss_green_cf__c(
+      value('Moss Green CF'),
+      order(222),
+      active(false)
+   ),
+   Picklistentry moss_mp__c(
+      value('Moss MP'),
+      order(223),
+      active(false)
+   ),
+   Picklistentry mother_of_pearl_rv__c(
+      value('Mother of Pearl RV'),
+      order(224),
+      active(false)
+   ),
+   Picklistentry mulberry_sc__c(
+      value('Mulberry SC'),
+      order(225),
+      active(false)
+   ),
+   Picklistentry mummy_brown_km__c(
+      value('Mummy Brown KM'),
+      order(226),
+      active(false)
+   ),
+   Picklistentry mustard_ak__c(
+      value('Mustard AK'),
+      order(227),
+      active(false)
+   ),
+   Picklistentry myellow_acg__c(
+      value('Myellow ACG'),
+      order(228),
+      active(false)
+   ),
+   Picklistentry naranja_tm__c(
+      value('Naranja TM'),
+      order(229),
+      active(false)
+   ),
+   Picklistentry navy_blue_as__c(
+      value('Navy Blue AS'),
+      order(230),
+      active(false)
+   ),
+   Picklistentry navy_blue_er__c(
+      value('Navy Blue ER'),
+      order(231),
+      active(false)
+   ),
+   Picklistentry navy_blue_jem__c(
+      value('Navy blue JEM'),
+      order(232),
+      active(false)
+   ),
+   Picklistentry navy_ma__c(
+      value('Navy MA'),
+      order(233),
+      active(false)
+   ),
+   Picklistentry neon_green_lo__c(
+      value('Neon Green LO'),
+      order(234),
+      active(false)
+   ),
+   Picklistentry neon_orange_jw__c(
+      value('Neon Orange JW'),
+      order(235),
+      active(false)
+   ),
+   Picklistentry neon_yellow_jb__c(
+      value('Neon Yellow JB'),
+      order(236),
+      active(false)
+   ),
+   Picklistentry not_sky_blue_mm__c(
+      value('NOT Sky Blue MM'),
+      order(237),
+      active(false)
+   ),
+   Picklistentry ocean_blue_sc__c(
+      value('Ocean Blue SC'),
+      order(238),
+      active(false)
+   ),
+   Picklistentry ochre_my__c(
+      value('Ochre MY'),
+      order(239),
+      active(false)
+   ),
+   Picklistentry ochre_violet_aa__c(
+      value('Ochre Violet AA'),
+      order(240),
+      active(false)
+   ),
+   Picklistentry off_white_kak__c(
+      value('Off White KAK'),
+      order(241),
+      active(false)
+   ),
+   Picklistentry olive_green_aj__c(
+      value('Olive Green AJ'),
+      order(242),
+      active(false)
+   ),
+   Picklistentry olive_green_jk__c(
+      value('Olive Green JK'),
+      order(243),
+      active(false)
+   ),
+   Picklistentry olive_so__c(
+      value('Olive SO'),
+      order(244),
+      active(false)
+   ),
+   Picklistentry olive_zs__c(
+      value('Olive ZS'),
+      order(245),
+      active(false)
+   ),
+   Picklistentry opal_fm__c(
+      value('Opal FM'),
+      order(246),
+      active(false)
+   ),
+   Picklistentry oraiste_cmd__c(
+      value('Oraiste CMD'),
+      order(247),
+      active(true)
+   ),
+   Picklistentry orange__c(
+      value('Orange'),
+      order(248),
+      active(true)
+   ),
+   Picklistentry orange_ff8c00_lk__c(
+      value('Orange #FF8C00 LK'),
+      order(249),
+      active(false)
+   ),
+   Picklistentry orange_kc__c(
+      value('Orange KC'),
+      order(250),
+      active(false)
+   ),
+   Picklistentry pantone_brown_je__c(
+      value('Pantone Brown JE'),
+      order(251),
+      active(false)
+   ),
+   Picklistentry pantone_red_ad__c(
+      value('Pantone Red AD'),
+      order(252),
+      active(false)
+   ),
+   Picklistentry pastel_yellow_tbr__c(
+      value('Pastel Yellow TBR'),
+      order(253),
+      active(false)
+   ),
+   Picklistentry peach_mk__c(
+      value('Peach MK'),
+      order(254),
+      active(false)
+   ),
+   Picklistentry peppermint_green_sh__c(
+      value('Peppermint Green SH'),
+      order(255),
+      active(false)
+   ),
+   Picklistentry periwinkle_np__c(
+      value('Periwinkle NP'),
+      order(256),
+      active(false)
+   ),
+   Picklistentry periwinkle_sk__c(
+      value('Periwinkle SK'),
+      order(257),
+      active(false)
+   ),
+   Picklistentry petrol_eo__c(
+      value('Petrol EO'),
+      order(258),
+      active(false)
+   ),
+   Picklistentry neon_green__c(
+      value('Neon Green'),
+      order(259),
+      active(true)
+   ),
+   Picklistentry phl_union_blue_js__c(
+      value('PHL Union Blue JS'),
+      order(260),
+      active(false)
+   ),
+   Picklistentry phthalo_blue_ja__c(
+      value('Phthalo Blue JA'),
+      order(261),
+      active(false)
+   ),
+   Picklistentry pickle_pn__c(
+      value('Pickle PN'),
+      order(262),
+      active(false)
+   ),
+   Picklistentry forest_green_nf__c(
+      value('Pine Green NF'),
+      order(263),
+      active(false)
+   ),
+   Picklistentry pine_green_lk__c(
+      value('Pine Green LK'),
+      order(264),
+      active(false)
+   ),
+   Picklistentry pink_ah__c(
+      value('Pink AH'),
+      order(265),
+      active(false)
+   ),
+   Picklistentry pink_arb__c(
+      value('Pink ARB'),
+      order(266),
+      active(false)
+   ),
+   Picklistentry pink_cc__c(
+      value('Pink CC'),
+      order(267),
+      active(false)
+   ),
+   Picklistentry pink_blue_mg__c(
+      value('Pink Blue MG'),
+      order(268),
+      active(false)
+   ),
+   Picklistentry pink_ec__c(
+      value('Pink EC'),
+      order(269),
+      active(false)
+   ),
+   Picklistentry pink_dp__c(
+      value('Pink DP'),
+      order(270),
+      active(false)
+   ),
+   Picklistentry pink_es__c(
+      value('Pink ES'),
+      order(271),
+      active(false)
+   ),
+   Picklistentry pink_hf__c(
+      value('Pink HF'),
+      order(272),
+      active(false)
+   ),
+   Picklistentry pink_hr__c(
+      value('Pink HR'),
+      order(273),
+      active(false)
+   ),
+   Picklistentry pink_jw__c(
+      value('Pink JW'),
+      order(274),
+      active(false)
+   ),
+   Picklistentry pink_ijt__c(
+      value('Pink IJT'),
+      order(275),
+      active(false)
+   ),
+   Picklistentry pink_lc__c(
+      value('Pink LC'),
+      order(276),
+      active(false)
+   ),
+   Picklistentry pink_ka__c(
+      value('Pink KA'),
+      order(277),
+      active(false)
+   ),
+   Picklistentry pink_lt__c(
+      value('Pink LT'),
+      order(278),
+      active(false)
+   ),
+   Picklistentry pink_mk__c(
+      value('Pink MK'),
+      order(279),
+      active(false)
+   ),
+   Picklistentry pink_lg__c(
+      value('Pink LG'),
+      order(280),
+      active(false)
+   ),
+   Picklistentry pink_sh__c(
+      value('Pink SH'),
+      order(281),
+      active(false)
+   ),
+   Picklistentry pink_tw__c(
+      value('Pink TW'),
+      order(282),
+      active(false)
+   ),
+   Picklistentry pink_mt__c(
+      value('Pink MT'),
+      order(283),
+      active(false)
+   ),
+   Picklistentry pistachio_tsk__c(
+      value('Pistachio TSK'),
+      order(284),
+      active(false)
+   ),
+   Picklistentry pink_zsp__c(
+      value('Pink ZSP'),
+      order(285),
+      active(false)
+   ),
+   Picklistentry plum_dss__c(
+      value('Plum DSS'),
+      order(286),
+      active(false)
+   ),
+   Picklistentry plum_azk__c(
+      value('Plum AZK'),
+      order(287),
+      active(false)
+   ),
+   Picklistentry primary_orange_jm__c(
+      value('Primary Orange JM'),
+      order(288),
+      active(false)
+   ),
+   Picklistentry ponceau_cp__c(
+      value('Ponceau CP'),
+      order(289),
+      active(false)
+   ),
+   Picklistentry puce_ak__c(
+      value('Puce AK'),
+      order(290),
+      active(false)
+   ),
+   Picklistentry purple_aj__c(
+      value('Purple AJ'),
+      order(291),
+      active(false)
+   ),
+   Picklistentry purple_ak__c(
+      value('Purple AK'),
+      order(292),
+      active(false)
+   ),
+   Picklistentry purple_ap__c(
+      value('Purple AP'),
+      order(293),
+      active(false)
+   ),
+   Picklistentry purple_ast__c(
+      value('Purple AST'),
+      order(294),
+      active(false)
+   ),
+   Picklistentry purple_eg__c(
+      value('Purple EG'),
+      order(295),
+      active(true)
+   ),
+   Picklistentry purple_bbb__c(
+      value('Purple BBB'),
+      order(296),
+      active(false)
+   ),
+   Picklistentry purple_fm__c(
+      value('Purple FM'),
+      order(297),
+      active(false)
+   ),
+   Picklistentry purple_gd__c(
+      value('Purple GD'),
+      order(298),
+      active(false)
+   ),
+   Picklistentry purple_fv__c(
+      value('Purple FV'),
+      order(299),
+      active(false)
+   ),
+   Picklistentry purple_hh__c(
+      value('Purple HH'),
+      order(300),
+      active(false)
+   ),
+   Picklistentry purple_mc__c(
+      value('Purple MC'),
+      order(301),
+      active(true)
+   ),
+   Picklistentry purple_mdm__c(
+      value('Purple MDM'),
+      order(302),
+      active(false)
+   ),
+   Picklistentry purple_kwk__c(
+      value('Purple KWK'),
+      order(303),
+      active(false)
+   ),
+   Picklistentry purple_rmk__c(
+      value('Purple RMK'),
+      order(304),
+      active(false)
+   ),
+   Picklistentry purple_sb__c(
+      value('Purple SB'),
+      order(305),
+      active(true)
+   ),
+   Picklistentry purple_sm__c(
+      value('Purple SM'),
+      order(306),
+      active(false)
+   ),
+   Picklistentry purple_sp__c(
+      value('Purple SP'),
+      order(307),
+      active(false)
+   ),
+   Picklistentry purple_mk__c(
+      value('Purple MK'),
+      order(308),
+      active(false)
+   ),
+   Picklistentry purplegray_rd__c(
+      value('Purplegray RD'),
+      order(309),
+      active(false)
+   ),
+   Picklistentry quercitron_tm__c(
+      value('Quercitron TM'),
+      order(310),
+      active(false)
+   ),
+   Picklistentry racing_green_al__c(
+      value('Racing Green AL'),
+      order(311),
+      active(false)
+   ),
+   Picklistentry purplemonkeydishwasher_pd__c(
+      value('Purplemonkeydishwasher PD'),
+      order(312),
+      active(false)
+   ),
+   Picklistentry rainbow_np__c(
+      value('Rainbow NP'),
+      order(313),
+      active(false)
+   ),
+   Picklistentry red_cs__c(
+      value('Red - CS'),
+      order(314),
+      active(false)
+   ),
+   Picklistentry raincloud_grey_kk__c(
+      value('Raincloud Grey KK'),
+      order(315),
+      active(false)
+   ),
+   Picklistentry red_ajc__c(
+      value('Red AJC'),
+      order(316),
+      active(false)
+   ),
+   Picklistentry red_af__c(
+      value('Red AF'),
+      order(317),
+      active(false)
+   ),
+   Picklistentry red_blm__c(
+      value('Red BLM'),
+      order(318),
+      active(false)
+   ),
+   Picklistentry red_ca__c(
+      value('Red CA'),
+      order(319),
+      active(false)
+   ),
+   Picklistentry red_dsz__c(
+      value('Red DSZ'),
+      order(320),
+      active(false)
+   ),
+   Picklistentry red_mb__c(
+      value('Red MB'),
+      order(321),
+      active(false)
+   ),
+   Picklistentry red_mm__c(
+      value('Red MM'),
+      order(322),
+      active(true)
+   ),
+   Picklistentry red_nm__c(
+      value('Red NM'),
+      order(323),
+      active(false)
+   ),
+   Picklistentry red_jw__c(
+      value('Red JW'),
+      order(324),
+      active(false)
+   ),
+   Picklistentry red_ow__c(
+      value('Red OW'),
+      order(325),
+      active(false)
+   ),
+   Picklistentry red_stt__c(
+      value('Red STT'),
+      order(326),
+      active(false)
+   ),
+   Picklistentry red_sz_test2__c(
+      value('Red SZ test2'),
+      order(327),
+      active(false)
+   ),
+   Picklistentry red_sz__c(
+      value('Red SZb'),
+      order(328),
+      active(false)
+   ),
+   Picklistentry red_velvet_bgdv__c(
+      value('Red Velvet BGdV'),
+      order(329),
+      active(true)
+   ),
+   Picklistentry red_rs__c(
+      value('Red RS'),
+      order(330),
+      active(false)
+   ),
+   Picklistentry red_velvet_jg__c(
+      value('Red Velvet JG'),
+      order(331),
+      active(false)
+   ),
+   Picklistentry rhubarb_ld__c(
+      value('Rhubarb LD'),
+      order(332),
+      active(false)
+   ),
+   Picklistentry robs_awesome_color__c(
+      value('Rob''s Awesome Color'),
+      order(333),
+      active(false)
+   ),
+   Picklistentry redish_mauve_ac__c(
+      value('Redish Mauve AC'),
+      order(334),
+      active(false)
+   ),
+   Picklistentry rose_quartz_ld__c(
+      value('Rose Quartz - LD'),
+      order(335),
+      active(false)
+   ),
+   Picklistentry robin_blue_mav__c(
+      value('Robin Blue MAV'),
+      order(336),
+      active(false)
+   ),
+   Picklistentry rose_red_jr__c(
+      value('Rose Red JR'),
+      order(337),
+      active(false)
+   ),
+   Picklistentry royal_blue_dheeraj__c(
+      value('Royal Blue Dheeraj'),
+      order(338),
+      active(false)
+   ),
+   Picklistentry royal_blue_phg__c(
+      value('Royal Blue PHG'),
+      order(339),
+      active(false)
+   ),
+   Picklistentry royal_blue_tf__c(
+      value('Royal Blue TF'),
+      order(340),
+      active(false)
+   ),
+   Picklistentry royal_purple_tlt__c(
+      value('Royal Purple TLT'),
+      order(341),
+      active(true)
+   ),
+   Picklistentry rubine_ar__c(
+      value('Rubine AR'),
+      order(342),
+      active(false)
+   ),
+   Picklistentry ruby_acr__c(
+      value('Ruby ACR'),
+      order(343),
+      active(false)
+   ),
+   Picklistentry royal_blue_ms__c(
+      value('Royal Blue MS'),
+      order(344),
+      active(false)
+   ),
+   Picklistentry saffron_jl__c(
+      value('Saffron JL'),
+      order(345),
+      active(false)
+   ),
+   Picklistentry sage_ak__c(
+      value('Sage AK'),
+      order(346),
+      active(false)
+   ),
+   Picklistentry sage_green_ec__c(
+      value('Sage Green EC'),
+      order(347),
+      active(false)
+   ),
+   Picklistentry salmon_pink_jhd__c(
+      value('Salmon Pink JHD'),
+      order(348),
+      active(false)
+   ),
+   Picklistentry sage_green_sp__c(
+      value('Sage green SP'),
+      order(349),
+      active(false)
+   ),
+   Picklistentry sapphire_tb__c(
+      value('Sapphire TB'),
+      order(350),
+      active(false)
+   ),
+   Picklistentry sapphire_jws__c(
+      value('Sapphire JWS'),
+      order(351),
+      active(false)
+   ),
+   Picklistentry seafoam_green_as__c(
+      value('Seafoam Green AS'),
+      order(352),
+      active(false)
+   ),
+   Picklistentry scarlett_kg__c(
+      value('Scarlett KG'),
+      order(353),
+      active(false)
+   ),
+   Picklistentry seafoam_green_nl__c(
+      value('Seafoam Green NL'),
+      order(354),
+      active(false)
+   ),
+   Picklistentry seafoam_green_bc__c(
+      value('Seafoam Green BC'),
+      order(355),
+      active(false)
+   ),
+   Picklistentry seledine_kw__c(
+      value('Seledine KW'),
+      order(356),
+      active(false)
+   ),
+   Picklistentry sepia_vs__c(
+      value('Sepia VS'),
+      order(357),
+      active(false)
+   ),
+   Picklistentry silver_rj__c(
+      value('Silver RJ'),
+      order(358),
+      active(false)
+   ),
+   Picklistentry sinopia_md__c(
+      value('Sinopia MD'),
+      order(359),
+      active(false)
+   ),
+   Picklistentry shrimp_pink_bb__c(
+      value('Shrimp Pink BB'),
+      order(360),
+      active(false)
+   ),
+   Picklistentry sky_blue_ai__c(
+      value('Sky Blue AI'),
+      order(361),
+      active(false)
+   ),
+   Picklistentry sky_blue_cj__c(
+      value('Sky Blue CJ'),
+      order(362),
+      active(false)
+   ),
+   Picklistentry sky_blue_as__c(
+      value('Sky Blue AS'),
+      order(363),
+      active(false)
+   ),
+   Picklistentry sky_blue_gs__c(
+      value('Sky Blue GS'),
+      order(364),
+      active(false)
+   ),
+   Picklistentry sky_blue_ht__c(
+      value('Sky Blue HT'),
+      order(365),
+      active(false)
+   ),
+   Picklistentry sky_blue_jd__c(
+      value('SKY Blue JD'),
+      order(366),
+      active(false)
+   ),
+   Picklistentry sky_blue_ks__c(
+      value('Sky Blue KS'),
+      order(367),
+      active(false)
+   ),
+   Picklistentry sky_blue_lc__c(
+      value('Sky Blue LC'),
+      order(368),
+      active(false)
+   ),
+   Picklistentry sky_blue_pm__c(
+      value('Sky Blue PM'),
+      order(369),
+      active(false)
+   ),
+   Picklistentry sky_blue_mn__c(
+      value('Sky Blue MN'),
+      order(370),
+      active(false)
+   ),
+   Picklistentry sky_blue_ss__c(
+      value('Sky Blue SS'),
+      order(371),
+      active(false)
+   ),
+   Picklistentry sky_blue_se__c(
+      value('Sky Blue SE'),
+      order(372),
+      active(false)
+   ),
+   Picklistentry skyblue_jd__c(
+      value('Skyblue JD'),
+      order(373),
+      active(false)
+   ),
+   Picklistentry sunflower_yellow_bf__c(
+      value('Sunflower Yellow BF'),
+      order(374),
+      active(false)
+   ),
+   Picklistentry sky_blue_yrc__c(
+      value('Sky Blue YRC'),
+      order(375),
+      active(false)
+   ),
+   Picklistentry sunshine_kjl__c(
+      value('Sunshine KJL'),
+      order(376),
+      active(false)
+   ),
+   Picklistentry sunset_orange_dt__c(
+      value('Sunset Orange DT'),
+      order(377),
+      active(false)
+   ),
+   Picklistentry super_blue_lb__c(
+      value('Super Blue LB'),
+      order(378),
+      active(false)
+   ),
+   Picklistentry sweet_dreams_847_mu__c(
+      value('Sweet Dreams 847 MU'),
+      order(379),
+      active(false)
+   ),
+   Picklistentry tangerine_as__c(
+      value('Tangerine AS'),
+      order(380),
+      active(false)
+   ),
+   Picklistentry super_light_blue_ac__c(
+      value('Super Light Blue AC'),
+      order(381),
+      active(false)
+   ),
+   Picklistentry tangerine_cd__c(
+      value('Tangerine CD'),
+      order(382),
+      active(false)
+   ),
+   Picklistentry taupe_mh__c(
+      value('Taupe MH'),
+      order(383),
+      active(false)
+   ),
+   Picklistentry taupe_sd__c(
+      value('Taupe SD'),
+      order(384),
+      active(true)
+   ),
+   Picklistentry tangerine_md__c(
+      value('Tangerine MD'),
+      order(385),
+      active(false)
+   ),
+   Picklistentry teal_ab__c(
+      value('Teal AB'),
+      order(386),
+      active(false)
+   ),
+   Picklistentry teal_ah__c(
+      value('Teal AH'),
+      order(387),
+      active(false)
+   ),
+   Picklistentry teal_al__c(
+      value('Teal AL'),
+      order(388),
+      active(false)
+   ),
+   Picklistentry taupe_tjs__c(
+      value('Taupe TJS'),
+      order(389),
+      active(false)
+   ),
+   Picklistentry teal_ap__c(
+      value('Teal AP'),
+      order(390),
+      active(false)
+   ),
+   Picklistentry teal_aw__c(
+      value('Teal AW'),
+      order(391),
+      active(false)
+   ),
+   Picklistentry teal_ba__c(
+      value('Teal BA'),
+      order(392),
+      active(false)
+   ),
+   Picklistentry teal_bc__c(
+      value('Teal BC'),
+      order(393),
+      active(false)
+   ),
+   Picklistentry teal_bh__c(
+      value('Teal BH'),
+      order(394),
+      active(false)
+   ),
+   Picklistentry teal_bm__c(
+      value('Teal BM'),
+      order(395),
+      active(false)
+   ),
+   Picklistentry teal_am__c(
+      value('Teal AM'),
+      order(396),
+      active(false)
+   ),
+   Picklistentry teal_cg__c(
+      value('Teal CG'),
+      order(397),
+      active(false)
+   ),
+   Picklistentry teal_cl__c(
+      value('Teal CL'),
+      order(398),
+      active(false)
+   ),
+   Picklistentry teal_cm__c(
+      value('Teal CM'),
+      order(399),
+      active(false)
+   ),
+   Picklistentry teal_ds__c(
+      value('Teal DS'),
+      order(400),
+      active(false)
+   ),
+   Picklistentry teal_ec__c(
+      value('Teal EC'),
+      order(401),
+      active(false)
+   ),
+   Picklistentry teal_bsz__c(
+      value('Teal BSZ'),
+      order(402),
+      active(false)
+   ),
+   Picklistentry teal_er__c(
+      value('Teal ER'),
+      order(403),
+      active(false)
+   ),
+   Picklistentry teal_fp__c(
+      value('Teal FP'),
+      order(404),
+      active(false)
+   ),
+   Picklistentry teal_gm__c(
+      value('Teal G.M.'),
+      order(405),
+      active(false)
+   ),
+   Picklistentry teal_gnd__c(
+      value('Teal GND'),
+      order(406),
+      active(false)
+   ),
+   Picklistentry teal_hdt__c(
+      value('Teal HDT'),
+      order(407),
+      active(false)
+   ),
+   Picklistentry teal_jb__c(
+      value('Teal JB'),
+      order(408),
+      active(false)
+   ),
+   Picklistentry teal_jf__c(
+      value('Teal JF'),
+      order(409),
+      active(false)
+   ),
+   Picklistentry teal_jl__c(
+      value('Teal JL'),
+      order(410),
+      active(false)
+   ),
+   Picklistentry teal_kc__c(
+      value('Teal KC'),
+      order(411),
+      active(false)
+   ),
+   Picklistentry teal_kqc__c(
+      value('Teal KQC'),
+      order(412),
+      active(true)
+   ),
+   Picklistentry teal_lb__c(
+      value('Teal LB'),
+      order(413),
+      active(false)
+   ),
+   Picklistentry teal_eg__c(
+      value('Teal EG'),
+      order(414),
+      active(false)
+   ),
+   Picklistentry teal_lj__c(
+      value('Teal LJ'),
+      order(415),
+      active(false)
+   ),
+   Picklistentry teal_ll__c(
+      value('Teal LL'),
+      order(416),
+      active(false)
+   ),
+   Picklistentry teal_lb2__c(
+      value('Teal LB2'),
+      order(417),
+      active(false)
+   ),
+   Picklistentry teal_ls__c(
+      value('Teal LS'),
+      order(418),
+      active(false)
+   ),
+   Picklistentry teal_maku__c(
+      value('Teal MaKu'),
+      order(419),
+      active(false)
+   ),
+   Picklistentry teal_matlup__c(
+      value('Teal MatLup'),
+      order(420),
+      active(false)
+   ),
+   Picklistentry teal_mira__c(
+      value('Teal MiRa'),
+      order(421),
+      active(false)
+   ),
+   Picklistentry teal_mj__c(
+      value('Teal MJ'),
+      order(422),
+      active(false)
+   ),
+   Picklistentry teal_mm__c(
+      value('Teal MM'),
+      order(423),
+      active(false)
+   ),
+   Picklistentry teal_mo__c(
+      value('Teal MO'),
+      order(424),
+      active(false)
+   ),
+   Picklistentry teal_mwu__c(
+      value('Teal MWU'),
+      order(425),
+      active(true)
+   ),
+   Picklistentry teal_ot__c(
+      value('Teal OT'),
+      order(426),
+      active(false)
+   ),
+   Picklistentry teal_pk__c(
+      value('Teal PK'),
+      order(427),
+      active(false)
+   ),
+   Picklistentry teal_lm__c(
+      value('Teal LM'),
+      order(428),
+      active(false)
+   ),
+   Picklistentry teal_ras__c(
+      value('Teal RAS'),
+      order(429),
+      active(false)
+   ),
+   Picklistentry teal_pmt__c(
+      value('Teal PMT'),
+      order(430),
+      active(false)
+   ),
+   Picklistentry teal_sg__c(
+      value('Teal SG'),
+      order(431),
+      active(false)
+   ),
+   Picklistentry teal_sm__c(
+      value('Teal SM'),
+      order(432),
+      active(false)
+   ),
+   Picklistentry teal_sw__c(
+      value('Teal SW'),
+      order(433),
+      active(false)
+   ),
+   Picklistentry teal_tas__c(
+      value('Teal TAS'),
+      order(434),
+      active(false)
+   ),
+   Picklistentry teal_rc__c(
+      value('Teal RC'),
+      order(435),
+      active(false)
+   ),
+   Picklistentry teal_yk__c(
+      value('Teal YK'),
+      order(436),
+      active(false)
+   ),
+   Picklistentry teal_tn__c(
+      value('Teal TN'),
+      order(437),
+      active(false)
+   ),
+   Picklistentry test_color_jjy__c(
+      value('Test Color JJY'),
+      order(438),
+      active(false)
+   ),
+   Picklistentry terrific_teal_jb__c(
+      value('Terrific Teal JB'),
+      order(439),
+      active(false)
+   ),
+   Picklistentry test_ls__c(
+      value('Test LS'),
+      order(440),
+      active(false)
+   ),
+   Picklistentry tranquil_retreat_my__c(
+      value('Tranquil Retreat MY'),
+      order(441),
+      active(false)
+   ),
+   Picklistentry turquesa_mr__c(
+      value('Turquesa MR'),
+      order(442),
+      active(false)
+   ),
+   Picklistentry turquoise_af__c(
+      value('Turquoise AF'),
+      order(443),
+      active(false)
+   ),
+   Picklistentry troubled_green_cs__c(
+      value('Troubled Green CS'),
+      order(444),
+      active(false)
+   ),
+   Picklistentry turquoise_cs__c(
+      value('Turquoise CS'),
+      order(445),
+      active(false)
+   ),
+   Picklistentry turquoise_elg__c(
+      value('Turquoise ELG'),
+      order(446),
+      active(false)
+   ),
+   Picklistentry turquoise_hg__c(
+      value('Turquoise HG'),
+      order(447),
+      active(false)
+   ),
+   Picklistentry turquoise_ap__c(
+      value('Turquoise AP'),
+      order(448),
+      active(false)
+   ),
+   Picklistentry turquoise_hp__c(
+      value('Turquoise HP'),
+      order(449),
+      active(false)
+   ),
+   Picklistentry turquoise_nkn__c(
+      value('Turquoise NKN'),
+      order(450),
+      active(false)
+   ),
+   Picklistentry turquoise_pb__c(
+      value('Turquoise PB'),
+      order(451),
+      active(false)
+   ),
+   Picklistentry turquoise_se__c(
+      value('Turquoise SE'),
+      order(452),
+      active(false)
+   ),
+   Picklistentry turquoise_sr__c(
+      value('Turquoise SR'),
+      order(453),
+      active(false)
+   ),
+   Picklistentry turquoise_tr__c(
+      value('Turquoise TR'),
+      order(454),
+      active(false)
+   ),
+   Picklistentry turquoise_hs__c(
+      value('Turquoise HS'),
+      order(455),
+      active(false)
+   ),
+   Picklistentry tyrian_purple_ds__c(
+      value('Tyrian Purple DS'),
+      order(456),
+      active(false)
+   ),
+   Picklistentry tyrian_purple_gvc__c(
+      value('Tyrian Purple GVC'),
+      order(457),
+      active(false)
+   ),
+   Picklistentry vantablack_sc__c(
+      value('Vantablack SC'),
+      order(458),
+      active(false)
+   ),
+   Picklistentry veeva_orange_jay__c(
+      value('Veeva Orange JAY'),
+      order(459),
+      active(false)
+   ),
+   Picklistentry turtle_green_tn__c(
+      value('Turtle Green TN'),
+      order(460),
+      active(false)
+   ),
+   Picklistentry vermell_mra__c(
+      value('Vermell MRA'),
+      order(461),
+      active(true)
+   ),
+   Picklistentry vermillion_jjl__c(
+      value('Vermillion JJL'),
+      order(462),
+      active(true)
+   ),
+   Picklistentry very_peri_bv__c(
+      value('Very Peri BV'),
+      order(463),
+      active(false)
+   ),
+   Picklistentry verde_kb__c(
+      value('Verde - KB'),
+      order(464),
+      active(false)
+   ),
+   Picklistentry violet_cg__c(
+      value('Violet CG'),
+      order(465),
+      active(false)
+   ),
+   Picklistentry violet_jr__c(
+      value('Violet JR'),
+      order(466),
+      active(false)
+   ),
+   Picklistentry vibrant_vern_orange_js__c(
+      value('Vibrant Vern Orange JS'),
+      order(467),
+      active(false)
+   ),
+   Picklistentry violet_kr__c(
+      value('Violet KR'),
+      order(468),
+      active(false)
+   ),
+   Picklistentry violet_mgh__c(
+      value('Violet MGH'),
+      order(469),
+      active(false)
+   ),
+   Picklistentry violet_sp__c(
+      value('Violet SP'),
+      order(470),
+      active(false)
+   ),
+   Picklistentry wenge_svg__c(
+      value('Wenge SVG'),
+      order(471),
+      active(false)
+   ),
+   Picklistentry white_fta__c(
+      value('White FTA'),
+      order(472),
+      active(false)
+   ),
+   Picklistentry violet_ks__c(
+      value('Violet KS'),
+      order(473),
+      active(false)
+   ),
+   Picklistentry whiteblue_argentina_punit__c(
+      value('White-Blue Argentina Punit'),
+      order(474),
+      active(false)
+   ),
+   Picklistentry yellow_ih__c(
+      value('Yellow IH'),
+      order(475),
+      active(false)
+   ),
+   Picklistentry yellow_jr__c(
+      value('Yellow JR'),
+      order(476),
+      active(true)
+   ),
+   Picklistentry yellow_rk__c(
+      value('Yellow RK'),
+      order(477),
+      active(false)
+   ),
+   Picklistentry yellow_sn__c(
+      value('Yellow SN'),
+      order(478),
+      active(false)
+   ),
+   Picklistentry wine_red_qt__c(
+      value('Wine Red QT'),
+      order(479),
+      active(false)
+   ),
+   Picklistentry yellow_tik__c(
+      value('Yellow TIK'),
+      order(480),
+      active(false)
+   ),
+   Picklistentry yellowish_blue_dave__c(
+      value('Yellowish Blue DAVE'),
+      order(481),
+      active(false)
+   ),
+   Picklistentry pomaranczowy_zk__c(
+      value('Pomaranczowy ZK'),
+      order(482),
+      active(false)
+   ),
+   Picklistentry mint_green_as__c(
+      value('Mint Green AS'),
+      order(483),
+      active(false)
+   ),
+   Picklistentry sky_blue_jt__c(
+      value('Sky Blue JT'),
+      order(484),
+      active(false)
+   ),
+   Picklistentry sky_blue_zk__c(
+      value('Sky Blue ZK'),
+      order(485),
+      active(false)
+   ),
+   Picklistentry fulvous_mp__c(
+      value('Fulvous MP'),
+      order(486),
+      active(false)
+   ),
+   Picklistentry navy_blue_tf__c(
+      value('Navy Blue TF'),
+      order(487),
+      active(false)
+   ),
+   Picklistentry sunset_orange_as__c(
+      value('Sunset Orange AS'),
+      order(488),
+      active(false)
+   ),
+   Picklistentry cavaliers_wine_jl__c(
+      value('Cavaliers Wine JL'),
+      order(489),
+      active(false)
+   ),
+   Picklistentry cerulean_cd__c(
+      value('Cerulean CD'),
+      order(490),
+      active(false)
+   ),
+   Picklistentry ml_red__c(
+      value('ml-red'),
+      order(491),
+      active(false)
+   ),
+   Picklistentry yellow_nyc__c(
+      value('Yellow NYC'),
+      order(492),
+      active(false)
+   ),
+   Picklistentry ml_green__c(
+      value('ml-green'),
+      order(493),
+      active(false)
+   ),
+   Picklistentry neon_pink_kt__c(
+      value('Neon Pink KT'),
+      order(494),
+      active(false)
+   ),
+   Picklistentry sky_blue_am__c(
+      value('Sky Blue AM'),
+      order(495),
+      active(false)
+   ),
+   Picklistentry cerulean_ed__c(
+      value('Cerulean ED'),
+      order(496),
+      active(false)
+   ),
+   Picklistentry very_very_bright_orange_lc__c(
+      value('Very Very Bright Orange LC'),
+      order(497),
+      active(false)
+   ),
+   Picklistentry red_cg__c(
+      value('Red CG'),
+      order(498),
+      active(false)
+   ),
+   Picklistentry pink_cbo__c(
+      value('Pink CBO'),
+      order(499),
+      active(false)
+   ),
+   Picklistentry navy_blue_cef__c(
+      value('Navy Blue CEF'),
+      order(500),
+      active(false)
+   ),
+   Picklistentry peacock_green_dd__c(
+      value('Peacock Green DD'),
+      order(501),
+      active(false)
+   ),
+   Picklistentry glacier_white_kp__c(
+      value('Glacier White KP'),
+      order(502),
+      active(false)
+   ),
+   Picklistentry peach_sh__c(
+      value('Peach SH'),
+      order(503),
+      active(false)
+   ),
+   Picklistentry eggshells_wp__c(
+      value('Eggshells WP'),
+      order(504),
+      active(false)
+   ),
+   Picklistentry pink_zd__c(
+      value('Pink ZD'),
+      order(505),
+      active(false)
+   ),
+   Picklistentry neon_jh__c(
+      value('Neon JH'),
+      order(506),
+      active(false)
+   ),
+   Picklistentry fuschia_ef__c(
+      value('Fuschia EF'),
+      order(507),
+      active(false)
+   ),
+   Picklistentry magenta_me__c(
+      value('Magenta ME'),
+      order(508),
+      active(false)
+   ),
+   Picklistentry ecru_tj__c(
+      value('Ecru TJ'),
+      order(509),
+      active(false)
+   ),
+   Picklistentry periwinkle_mg__c(
+      value('Periwinkle MG'),
+      order(510),
+      active(false)
+   ),
+   Picklistentry mikado_rm__c(
+      value('Mikado RM'),
+      order(511),
+      active(false)
+   ),
+   Picklistentry blue_steel_nvg__c(
+      value('Blue Steel NVG'),
+      order(512),
+      active(false)
+   ),
+   Picklistentry pastel_blue_lk__c(
+      value('Pastel Blue LK'),
+      order(513),
+      active(false)
+   ),
+   Picklistentry green_at__c(
+      value('Green AT'),
+      order(514),
+      active(false)
+   ),
+   Picklistentry burgundy_kv__c(
+      value('Burgundy KV'),
+      order(515),
+      active(false)
+   ),
+   Picklistentry sky_blue_ao__c(
+      value('Sky Blue AO'),
+      order(516),
+      active(false)
+   ),
+   Picklistentry turquoise_ah__c(
+      value('Turquoise AH'),
+      order(517),
+      active(false)
+   ),
+   Picklistentry leaf_green_akk__c(
+      value('Leaf Green AKK'),
+      order(518),
+      active(false)
+   ),
+   Picklistentry gold_fk__c(
+      value('Gold FK'),
+      order(519),
+      active(false)
+   ),
+   Picklistentry tan_sb__c(
+      value('Tan SB'),
+      order(520),
+      active(false)
+   ),
+   Picklistentry cobalt_blue_jk__c(
+      value('Cobalt Blue JK'),
+      order(521),
+      active(false)
+   ),
+   Picklistentry blue_mkc__c(
+      value('Blue MKC'),
+      order(522),
+      active(false)
+   ),
+   Picklistentry baby_blue_mc__c(
+      value('Baby Blue MC'),
+      order(523),
+      active(false)
+   ),
+   Picklistentry teal_aa__c(
+      value('Teal AA'),
+      order(524),
+      active(false)
+   ),
+   Picklistentry red_rb__c(
+      value('Red RB'),
+      order(525),
+      active(false)
+   ),
+   Picklistentry salmon_bc__c(
+      value('Salmon BC'),
+      order(526),
+      active(false)
+   ),
+   Picklistentry purple_bc__c(
+      value('Purple BC'),
+      order(527),
+      active(false)
+   ),
+   Picklistentry yellow_lm__c(
+      value('Yellow LM'),
+      order(528),
+      active(false)
+   ),
+   Picklistentry turquoise_lb__c(
+      value('Turquoise LB'),
+      order(529),
+      active(false)
+   ),
+   Picklistentry sea_blue_pj__c(
+      value('Sea Blue PJ'),
+      order(530),
+      active(false)
+   ),
+   Picklistentry mocha_zg__c(
+      value('Mocha ZG'),
+      order(531),
+      active(false)
+   ),
+   Picklistentry sky_blue_pp__c(
+      value('Sky Blue PP'),
+      order(532),
+      active(false)
+   ),
+   Picklistentry baby_pink_pj__c(
+      value('Baby Pink PJ'),
+      order(533),
+      active(false)
+   ),
+   Picklistentry olive_green_mma__c(
+      value('Olive Green MMA'),
+      order(534),
+      active(false)
+   ),
+   Picklistentry beige_sc__c(
+      value('Beige SC'),
+      order(535),
+      active(false)
+   ),
+   Picklistentry red_fn__c(
+      value('Red FN'),
+      order(536),
+      active(false)
+   ),
+   Picklistentry rosso_gm__c(
+      value('Rosso GM'),
+      order(537),
+      active(false)
+   ),
+   Picklistentry pink_ff6666_aa__c(
+      value('Pink #FF6666 AA'),
+      order(538),
+      active(false)
+   ),
+   Picklistentry red_mi__c(
+      value('Red MI'),
+      order(539),
+      active(false)
+   ),
+   Picklistentry pink_eb__c(
+      value('Pink EB'),
+      order(540),
+      active(false)
+   ),
+   Picklistentry white_nif__c(
+      value('White NIF'),
+      order(541),
+      active(false)
+   ),
+   Picklistentry red_mpd__c(
+      value('Red MPD'),
+      order(542),
+      active(false)
+   ),
+   Picklistentry magenta_rg__c(
+      value('Magenta RG'),
+      order(543),
+      active(false)
+   ),
+   Picklistentry emerald_green_vb__c(
+      value('Emerald Green VB'),
+      order(544),
+      active(true)
+   ),
+   Picklistentry cranberry_red_tb__c(
+      value('Cranberry Red TB'),
+      order(545),
+      active(false)
+   ),
+   Picklistentry brown_iv__c(
+      value('Brown IV'),
+      order(546),
+      active(false)
+   ),
+   Picklistentry groot_sm__c(
+      value('Groot SM'),
+      order(547),
+      active(false)
+   ),
+   Picklistentry ash_brown_hbjr__c(
+      value('Ash Brown HBJR'),
+      order(548),
+      active(false)
+   ),
+   Picklistentry f7941d_bg__c(
+      value('#F7941D BG'),
+      order(549),
+      active(false)
+   ),
+   Picklistentry burgundy_tp__c(
+      value('Burgundy TP'),
+      order(550),
+      active(false)
+   ),
+   Picklistentry prj_black__c(
+      value('prj-black'),
+      order(551),
+      active(true)
+   ),
+   Picklistentry tm_blue__c(
+      value('tm-blue'),
+      order(552),
+      active(false)
+   ),
+   Picklistentry ling_green__c(
+      value('ling-green'),
+      order(553),
+      active(false)
+   ),
+   Picklistentry black__c(
+      value('Black'),
+      order(554),
+      active(true)
+   ),
+   Picklistentry jt_oceanblue__c(
+      value('jt-oceanblue'),
+      order(555),
+      active(false)
+   ),
+   Picklistentry ml_red88__c(
+      value('ml-red88'),
+      order(556),
+      active(false)
+   ),
+   Picklistentry sapphire_blue_jd__c(
+      value('Sapphire Blue JD'),
+      order(557),
+      active(false)
+   ),
+   Picklistentry maroon_mn__c(
+      value('Maroon MN'),
+      order(558),
+      active(false)
+   ),
+   Picklistentry beige_sz__c(
+      value('Beige SZ'),
+      order(559),
+      active(false)
+   ),
+   Picklistentry fireball_fuschia_tdv__c(
+      value('Fireball Fuschia TDV'),
+      order(560),
+      active(false)
+   ),
+   Picklistentry sky_blue_wm__c(
+      value('Sky Blue WM'),
+      order(561),
+      active(false)
+   ),
+   Picklistentry magenta_ads__c(
+      value('Magenta ADS'),
+      order(562),
+      active(false)
+   ),
+   Picklistentry plum_oc__c(
+      value('Plum OC'),
+      order(563),
+      active(false)
+   ),
+   Picklistentry amber_mo__c(
+      value('Amber MO'),
+      order(564),
+      active(false)
+   ),
+   Picklistentry lilac_sa__c(
+      value('Lilac SA'),
+      order(565),
+      active(false)
+   ),
+   Picklistentry lavender_sa__c(
+      value('Lavender SA'),
+      order(566),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

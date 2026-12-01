@@ -1,0 +1,141 @@
+RECREATE Picklist process__sys (
+   label('Process'),
+   active(true),
+   Picklistentry olc_available_answer_design__sys(
+      value('Available Answer Design'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry olc_batch_approval__sys(
+      value('Batch Approval'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry olc_checklist__sys(
+      value('Checklist'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry olc_checklist_design__sys(
+      value('Checklist Design'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry olc_checklist_design_translations__sys(
+      value('Checklist Design Translations'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry olc_claims__sys(
+      value('Claims'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry olc_connection__sys(
+      value('Connection'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry olc_dependency_design__sys(
+      value('Dependency Design'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry olc_email__sys(
+      value('Email'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry dlc_general__sys(
+      value('General'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry olc_glossary_definition__sys(
+      value('Glossary Definition'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry olc_legal_hold__sys(
+      value('Legal Hold'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry olc_match_text_variation__sys(
+      value('Match Text Variation'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry olc_question_design__sys(
+      value('Question Design'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry olc_question_design_reference_doc__sys(
+      value('Question Design Reference Doc'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry olc_redaction__sys(
+      value('Redaction'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry olc_report__sys(
+      value('Report'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry olc_response__sys(
+      value('Response'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry olc_section_design__sys(
+      value('Section Design'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry dlc_staged__sys(
+      value('Staged'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry olc_subchecklist_design__sys(
+      value('Sub-Checklist Design'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry olc_trained_model__sys(
+      value('Trained Model'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry dlc_unclassified__sys(
+      value('Unclassified'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry olc_user_task__sys(
+      value('User Task'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry olc_validation_tracker__sys(
+      value('Validation Tracker'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry olc_validation_tracker_child__sys(
+      value('Validation Tracker Child'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry olc_vault_membership__sys(
+      value('Vault Membership'),
+      order(26),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('value_label_asc__sys')
+);

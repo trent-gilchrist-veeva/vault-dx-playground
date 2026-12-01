@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="in_authoring__c" label="Start Authoring" publicKey="start_authoring__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

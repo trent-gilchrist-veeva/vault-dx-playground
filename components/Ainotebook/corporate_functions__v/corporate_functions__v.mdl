@@ -1,0 +1,11 @@
+RECREATE Ainotebook corporate_functions__v (
+   label('Corporate Functions'),
+   active(false),
+   allow_connections(),
+   description(),
+   notebook_type('REMOTE'),
+   runtime_code(),
+   source_connection(),
+   source_notebook('corporate_functions__v'),
+   system_managed()
+);

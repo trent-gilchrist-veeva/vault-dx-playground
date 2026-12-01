@@ -1,0 +1,71 @@
+RECREATE Picklist ai_tool__c (
+   label('AI Tool'),
+   active(true),
+   Picklistentry gemini_chat__c(
+      value('Gemini Chat'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry gemini_gems__c(
+      value('Gemini Gems'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry gemini_notebook__c(
+      value('Gemini Notebook'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry claude_chat__c(
+      value('Claude Chat'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry claude_cowork__c(
+      value('Claude Cowork'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry claude_code__c(
+      value('Claude Code'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry google_ai_studio__c(
+      value('Google AI Studio'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry gemini_code_assist__c(
+      value('Gemini Code Assist'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry gemini_api__c(
+      value('Gemini API'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry test_helo_hb__c(
+      value('Test Helo'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry chartreuse_jh__c(
+      value('Chartreuse JH'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry blah_tool_ji__c(
+      value('Blah Tool JI'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry orange_jt__c(
+      value('Orange JT'),
+      order(12),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

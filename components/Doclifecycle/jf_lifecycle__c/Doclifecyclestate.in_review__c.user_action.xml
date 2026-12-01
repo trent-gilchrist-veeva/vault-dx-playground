@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="in_authoring__c" label="Return for Rework" publicKey="return_for_rework__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="in_approval__c" label="Submit for Approval" publicKey="submit_for_approval__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

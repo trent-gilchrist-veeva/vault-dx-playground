@@ -1,0 +1,26 @@
+RECREATE Picklist zz_restore_test__c (
+   label('Restore Test'),
+   active(true),
+   Picklistentry zz_test_one__c(
+      value('Test One'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry zz_test_two__c(
+      value('Test Two'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry zz_onion__c(
+      value('onion'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry zz_bean__c(
+      value('bean'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

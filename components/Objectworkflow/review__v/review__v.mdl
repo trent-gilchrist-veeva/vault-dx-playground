@@ -1,0 +1,102 @@
+RECREATE Objectworkflow review__v (
+   label('Review'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.general_lifecycle1__c'),
+   record_content_lifecycle(),
+   description(),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep are_changes_required__c(
+      label('Are changes required?'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.are_changes_required__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep assess_outcome__c(
+      label('Assess outcome'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.are_changes_required__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.assess_outcome__c.step_detail.xml),
+      description('All participants have completed the review process. Please assess the comments and annotations and determine the next state for these documents')
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review_and_provide_annotations__c(
+      label('Review and provide annotations'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.assess_outcome__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.review_and_provide_annotations__c.step_detail.xml),
+      description('Completion of this task indicates that you have conducted review and annotation of these documents".')
+   ),
+   Objectworkflowstep notification_review_completed__c(
+      label('Review completed, changes not required'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_review_completed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review_completed_changes_required__c(
+      label('Review completed, changes required'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.review_completed_changes_required__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start review workflow'),
+      type('start'),
+      next_steps('Objectworkflowstep.state_change_draft_to_in_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_draft_to_in_review__c(
+      label('State Change: Draft To In Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review_and_provide_annotations__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_draft_to_in_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_in_review_to_approved__c(
+      label('State Change: In Review To Approved'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.notification_review_completed__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_in_review_to_approved__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_in_review_to_draft__c(
+      label('State Change: In Review to Draft'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review_completed_changes_required__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_in_review_to_draft__c.step_detail.xml),
+      description()
+   )
+);

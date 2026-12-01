@@ -1,0 +1,151 @@
+RECREATE Picklist subprocess__sys (
+   label('Subprocess'),
+   active(true),
+   Picklistentry otp_base_available_answer_design__sys(
+      value('Base Available Answer Design'),
+      order(0),
+      active(true),
+      controlling_entries('olc_available_answer_design__sys')
+   ),
+   Picklistentry otp_base_checklist__sys(
+      value('Base Checklist'),
+      order(1),
+      active(true),
+      controlling_entries('olc_checklist__sys')
+   ),
+   Picklistentry otp_base_checklist_design__sys(
+      value('Base Checklist Design'),
+      order(2),
+      active(true),
+      controlling_entries('olc_checklist_design__sys')
+   ),
+   Picklistentry dty_base_document__sys(
+      value('Base Document'),
+      order(3),
+      active(true),
+      controlling_entries('dlc_general__sys')
+   ),
+   Picklistentry otp_base_redaction__sys(
+      value('Base Redaction'),
+      order(4),
+      active(true),
+      controlling_entries('olc_redaction__sys')
+   ),
+   Picklistentry otp_date_question__sys(
+      value('Date Question'),
+      order(5),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_date_response__sys(
+      value('Date Response'),
+      order(6),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_external__sys(
+      value('External'),
+      order(7),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_introduction_section__sys(
+      value('Introduction Section'),
+      order(8),
+      active(true),
+      controlling_entries('olc_section_design__sys')
+   ),
+   Picklistentry otp_llm__sys(
+      value('LLM'),
+      order(9),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_local__sys(
+      value('Local'),
+      order(10),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_multiple_choice_question__sys(
+      value('Multiple Choice Question'),
+      order(11),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_multiple_choice_response__sys(
+      value('Multiple Choice Response'),
+      order(12),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_number_question__sys(
+      value('Number Question'),
+      order(13),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_number_response__sys(
+      value('Number Response'),
+      order(14),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_question_dependency__sys(
+      value('Question Dependency'),
+      order(15),
+      active(true),
+      controlling_entries('olc_dependency_design__sys')
+   ),
+   Picklistentry otp_question_section__sys(
+      value('Question Section'),
+      order(16),
+      active(true),
+      controlling_entries('olc_section_design__sys')
+   ),
+   Picklistentry otp_section_dependency__sys(
+      value('Section Dependency'),
+      order(17),
+      active(true),
+      controlling_entries('olc_dependency_design__sys')
+   ),
+   Picklistentry dty_staged__sys(
+      value('Staged'),
+      order(18),
+      active(true),
+      controlling_entries('dlc_staged__sys')
+   ),
+   Picklistentry otp_text_question__sys(
+      value('Text Question'),
+      order(19),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_text_response__sys(
+      value('Text Response'),
+      order(20),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_translation_provider__sys(
+      value('Translation Provider'),
+      order(21),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry dty_undefined__sys(
+      value('Undefined'),
+      order(22),
+      active(true),
+      controlling_entries('dlc_unclassified__sys')
+   ),
+   Picklistentry otp_vault_to_vault__sys(
+      value('Vault to Vault'),
+      order(23),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   system_managed(true),
+   controlling_picklist('process__sys'),
+   order_type('value_label_asc__sys')
+);

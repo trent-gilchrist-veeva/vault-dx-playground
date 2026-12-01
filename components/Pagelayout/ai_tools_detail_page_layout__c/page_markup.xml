@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.ai_tools__c">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="ai_tool__c" />
+            <vault:field reference="name__v" />
+            <vault:field reference="description__c" />
+            <vault:field reference="domain__c" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="last_initiated_by__sys" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

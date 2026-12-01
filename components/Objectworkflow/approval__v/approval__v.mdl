@@ -1,0 +1,94 @@
+RECREATE Objectworkflow approval__v (
+   label('Approval'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.general_lifecycle1__c'),
+   record_content_lifecycle(),
+   description(),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep any_changes_required__c(
+      label('Any changes required'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.any_changes_required__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep approval_completed_changes_needed__c(
+      label('Approval completed, changes needed'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_completed_changes_needed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification__c(
+      label('Approval completed, no changes needed'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep approve__c(
+      label('Approve'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.any_changes_required__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.approve__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.state_change_draft_to_in_approval__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_draft_to_in_approval__c(
+      label('State Change: Draft To In Approval'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approve__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_draft_to_in_approval__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change__c(
+      label('State Change:In Approval to Approved'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.notification__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_statein_approval_to_draft__c(
+      label('State Change:In Approval To Draft'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approval_completed_changes_needed__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_statein_approval_to_draft__c.step_detail.xml),
+      description()
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist report_tags__sys (
+   label('Report Tags'),
+   active(true),
+   Picklistentry veeva__sys(
+      value('Veeva'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry vault_ai__sys(
+      value('Vault AI'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);
